@@ -1,0 +1,11 @@
+{
+  "versao": "2026-11-23T17:00:00Z",
+  "pedidoMinimo": 200,
+  "frete": {
+    "Itapevi": 0,
+    "Jandira": 5,
+    "Barueri": 12,
+    "Cotia": 12
+  },
+  "produtos": {}
+}
